@@ -1,0 +1,7 @@
+node_modules
+dist
+.git
+.tmp-*
+*.tsbuildinfo
+test.js
+public/models/encrypt.cjs
