@@ -29,7 +29,7 @@ const Contact = () => {
               Github <MdArrowOutward />
             </a>
             <a
-              href="https://www.linkedin.com/in/rajesh-chityal-2a70141b3"
+              href="https://www.linkedin.com/in/aamir-shaikh-2bba60228/"
               target="_blank"
               data-cursor="disable"
               className="contact-social"
